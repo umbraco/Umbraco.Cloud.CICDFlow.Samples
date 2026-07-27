@@ -97,5 +97,6 @@ jobs:
             -PatchFile $(gitPatchFile)
             -LatestDeploymentId $(latestDeploymentId)
             -PipelineVendor $(pipelineVendor)
-            -GitUserName "Azure Pipeline"
-            -GitUserEmail "hosted.agent@dev.azure.com"
+        env:  
+          GIT_USER_NAME: Azure Pipeline
+          GIT_USER_EMAIL: hosted.agent@dev.azure.com
