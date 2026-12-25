@@ -9,16 +9,11 @@ param (
     
     [Parameter(Position=3)]
     [string]
-    $PipelineVendor,
-
-    [Parameter(Position=3)]
-    [string]
-    $GitUserName,
-    
-    [Parameter(Position=4)]
-    [string]
-    $GitUserEmail
+    $PipelineVendor
 )
+
+$GitUserName = $env:GIT_USER_NAME
+$GitUserEmail = $env:GIT_USER_EMAIL
 
 git config user.name $GitUserName
 git config user.email $GitUserEmail
